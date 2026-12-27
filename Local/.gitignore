@@ -1,0 +1,14 @@
+/.venv/
+/cache/
+/data/
+/models/
+/llama/
+/classes/
+/BOOT-INF/
+/web/
+/generated/
+/__pycache__/
+*.gguf
+*.log
+*.onnx
+

@@ -1,0 +1,4 @@
+rapidocr-onnxruntime==1.4.4
+sherpa-onnx==2.0.4
+yt-dlp==2026.12.12
+tokenizers==1.0.1
